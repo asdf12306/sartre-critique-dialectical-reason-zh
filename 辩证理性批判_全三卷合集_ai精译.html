@@ -542,19 +542,19 @@ nav.toc-page .toc-sec > .toc-row a {
       <a href="#cover-top" onclick="onTocLinkClick(this)">扉页与体例说明</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
     <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#part-v0" onclick="onTocLinkClick(this)">前导卷：方法问题</a>
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part1" onclick="onTocLinkClick(this)">前导卷：方法问题</a>
     </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v0_00_intro-sec-1" onclick="onTocLinkClick(this)">译者导言</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_00_intro-sec-2" onclick="onTocLinkClick(this)">致谢</a>
@@ -562,31 +562,31 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_01_preface-sec-1" onclick="onTocLinkClick(this)">序言</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_02_ch01-sec-1" onclick="onTocLinkClick(this)">第一章 马克思主义与存在主义</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_03_ch02-sec-1" onclick="onTocLinkClick(this)">第二章 中介与辅助学科问题</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v0_04_ch03-sec-1" onclick="onTocLinkClick(this)">第三章 前进—逆推法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_04_ch03-sec-2" onclick="onTocLinkClick(this)">筹划</a>
@@ -594,91 +594,87 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_05_conclusion-sec-1" onclick="onTocLinkClick(this)">结论</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#part-v1-front" onclick="onTocLinkClick(this)">第一卷 · 实践集合体理论：卷首：编者说明与詹姆逊前言</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part2" onclick="onTocLinkClick(this)">第一卷 · 导论：实践集合体理论：前言与导论</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_00_editor-sec-1" onclick="onTocLinkClick(this)">编者按</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_01_foreword-sec-1" onclick="onTocLinkClick(this)">前言</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part1" onclick="onTocLinkClick(this)">卷首：导论</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_02_intro_ch01-sec-1" onclick="onTocLinkClick(this)">导论 第一章 教条辩证法与批判辩证法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-2" onclick="onTocLinkClick(this)">1 辩证的一元论</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-3" onclick="onTocLinkClick(this)">2 科学理性与辩证理性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-4" onclick="onTocLinkClick(this)">3 黑格尔的教条主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-5" onclick="onTocLinkClick(this)">4 马克思的辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-6" onclick="onTocLinkClick(this)">5 马克思主义中的思维、存在与真理</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-7" onclick="onTocLinkClick(this)">6 现代马克思主义中的外在辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-8" onclick="onTocLinkClick(this)">7 自然辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-9" onclick="onTocLinkClick(this)">8 对外在辩证法的批判</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-10" onclick="onTocLinkClick(this)">9 辩证理性的领域</a>
@@ -686,79 +682,79 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_03_intro_ch02-sec-1" onclick="onTocLinkClick(this)">导论 第二章 批判性考察的批判</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-2" onclick="onTocLinkClick(this)">1 批判性考察的基础</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-3" onclick="onTocLinkClick(this)">2 作为可理解性的辩证理性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-4" onclick="onTocLinkClick(this)">3 总体与总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-5" onclick="onTocLinkClick(this)">4 批判性考察与总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-6" onclick="onTocLinkClick(this)">5 批判性考察与行动</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-7" onclick="onTocLinkClick(this)">6 斯大林主义问题</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-8" onclick="onTocLinkClick(this)">7 个体问题</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-9" onclick="onTocLinkClick(this)">8 总体化与历史</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-10" onclick="onTocLinkClick(this)">9 初级可理解性与次级可理解性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-11" onclick="onTocLinkClick(this)">10 本书的构想</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-12" onclick="onTocLinkClick(this)">11 个体与历史</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-13" onclick="onTocLinkClick(this)">12 理智把握与领会</a>
@@ -766,31 +762,33 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part2" onclick="onTocLinkClick(this)">第一编：从个体实践到实践—惰性</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part3" onclick="onTocLinkClick(this)">第一卷 · 第一编：从个体实践到实践—惰性</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_04_bk1_ch01-sec-1" onclick="onTocLinkClick(this)">第一编 第一章 作为总体化的个体实践</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_04_bk1_ch01-sec-2" onclick="onTocLinkClick(this)">1 需要</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_04_bk1_ch01-sec-3" onclick="onTocLinkClick(this)">2 否定之否定</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_04_bk1_ch01-sec-4" onclick="onTocLinkClick(this)">3 劳动</a>
@@ -798,25 +796,25 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_05_bk1_ch02-sec-1" onclick="onTocLinkClick(this)">第一编 第二章 作为不同物质性领域之间中介的人际关系</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_05_bk1_ch02-sec-2" onclick="onTocLinkClick(this)">1 孤立的个体</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_05_bk1_ch02-sec-3" onclick="onTocLinkClick(this)">2 二元关系与第三方</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_05_bk1_ch02-sec-4" onclick="onTocLinkClick(this)">3 相互性、剥削与压迫</a>
@@ -824,31 +822,31 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_06_bk1_ch03-sec-1" onclick="onTocLinkClick(this)">第一编 第三章 作为被总体化的总体的物质——与必然性的初次遭遇</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-2" onclick="onTocLinkClick(this)">1 匮乏与生产方式</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-5" onclick="onTocLinkClick(this)">2 作为个体与集体实践之异化对象化的加工过的物质</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-8" onclick="onTocLinkClick(this)">3 作为辩证考察之新结构的必然性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-9" onclick="onTocLinkClick(this)">4 作为物质性的社会存在——阶级存在</a>
@@ -856,43 +854,43 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_07_bk1_ch04-sec-1" onclick="onTocLinkClick(this)">第一编 第四章 集结体</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-2" onclick="onTocLinkClick(this)">1 序列：排队</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-3" onclick="onTocLinkClick(this)">2 间接聚集：无线电广播</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-4" onclick="onTocLinkClick(this)">3 作为纽带的无能为力：自由市场</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-5" onclick="onTocLinkClick(this)">4 序列与舆论：大恐慌</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-6" onclick="onTocLinkClick(this)">5 序列与阶级：法国无产阶级</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-7" onclick="onTocLinkClick(this)">6 集体实践</a>
@@ -900,43 +898,45 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part3" onclick="onTocLinkClick(this)">第二编：从群体到历史</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part4" onclick="onTocLinkClick(this)">第一卷 · 第二编：从群体到历史</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_08_bk2_ch01-sec-1" onclick="onTocLinkClick(this)">第二编 第一章 熔合群体</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-2" onclick="onTocLinkClick(this)">1 群体的生成</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-3" onclick="onTocLinkClick(this)">2 攻占巴士底狱</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-4" onclick="onTocLinkClick(this)">3 第三方与群体</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-5" onclick="onTocLinkClick(this)">4 相互性的中介：超越性—内在性的张力</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-6" onclick="onTocLinkClick(this)">5 熔合群体的可理解性</a>
@@ -944,25 +944,25 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_09_bk2_ch02-sec-1" onclick="onTocLinkClick(this)">第二编 第二章 法定群体</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_09_bk2_ch02-sec-2" onclick="onTocLinkClick(this)">1 存续中的群体：分化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_09_bk2_ch02-sec-3" onclick="onTocLinkClick(this)">2 誓约</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_09_bk2_ch02-sec-4" onclick="onTocLinkClick(this)">3 友爱与恐惧</a>
@@ -970,25 +970,25 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_10_bk2_ch03-sec-1" onclick="onTocLinkClick(this)">第二编 第三章 组织</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_10_bk2_ch03-sec-2" onclick="onTocLinkClick(this)">1 有组织的实践与职能</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_10_bk2_ch03-sec-3" onclick="onTocLinkClick(this)">2 相互性与主动的被动性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_10_bk2_ch03-sec-4" onclick="onTocLinkClick(this)">3 结构；列维-斯特劳斯的著作</a>
@@ -996,37 +996,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_11_bk2_ch04-sec-1" onclick="onTocLinkClick(this)">第二编 第四章 被建构的辩证法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-2" onclick="onTocLinkClick(this)">1 个体实践与共同实践：搜捕</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-3" onclick="onTocLinkClick(this)">2 自发性与指挥</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-4" onclick="onTocLinkClick(this)">3 组织化亚群体中的分歧</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-5" onclick="onTocLinkClick(this)">4 作为过程的实践</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-6" onclick="onTocLinkClick(this)">5 泰勒制</a>
@@ -1034,55 +1034,55 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_12_bk2_ch05-sec-1" onclick="onTocLinkClick(this)">第二编 第五章 作为他者的群体统一性：积极分子</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_13_bk2_ch06-sec-1" onclick="onTocLinkClick(this)">第二编 第六章 制度</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-2" onclick="onTocLinkClick(this)">1 群体中经中介的相互性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-3" onclick="onTocLinkClick(this)">2 清洗与恐怖</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-4" onclick="onTocLinkClick(this)">3 制度化与惰性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-5" onclick="onTocLinkClick(this)">4 制度化与主权</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-6" onclick="onTocLinkClick(this)">5 国家与社会</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-7" onclick="onTocLinkClick(this)">6 他者导向：十大金曲、种族主义与反犹主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-8" onclick="onTocLinkClick(this)">7 官僚制与个人崇拜</a>
@@ -1090,37 +1090,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_14_bk2_ch07-sec-1" onclick="onTocLinkClick(this)">第二编 第七章 历史的位置</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-2" onclick="onTocLinkClick(this)">1 群体与集结体的相互性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-3" onclick="onTocLinkClick(this)">2 辩证考察的循环性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-4" onclick="onTocLinkClick(this)">3 作为制度、熔合群体与序列的工人阶级</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-5" onclick="onTocLinkClick(this)">4 经济主义、唯物主义与辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-6" onclick="onTocLinkClick(this)">5 作为实践与过程的种族主义和殖民主义</a>
@@ -1128,31 +1128,31 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_15_bk2_ch08-sec-1" onclick="onTocLinkClick(this)">第二编 第八章 阶级斗争与辩证理性</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-2" onclick="onTocLinkClick(this)">1 匮乏、暴力与资产阶级人道主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-3" onclick="onTocLinkClick(this)">2 作为资产阶级实践—过程的马尔萨斯主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-7" onclick="onTocLinkClick(this)">3 作为理性冲突的阶级斗争</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-8" onclick="onTocLinkClick(this)">4 历史的可理解性：没有总体化者的总体化</a>
@@ -1160,79 +1160,69 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part4" onclick="onTocLinkClick(this)">卷末：附录与原书术语表</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_16_appendix-sec-1" onclick="onTocLinkClick(this)">附录 萨特《方法问题》与《辩证理性批判》总序</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_17_glossary-sec-1" onclick="onTocLinkClick(this)">原书术语表</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-front" onclick="onTocLinkClick(this)">卷首：前言与编者序</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part5" onclick="onTocLinkClick(this)">第二卷 · 第三编 第一部分：斗争是可理解的吗？</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_00_foreword-sec-1" onclick="onTocLinkClick(this)">前言（弗雷德里克·詹姆逊）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_01_preface-sec-1" onclick="onTocLinkClick(this)">编者序（阿莱特·埃尔卡伊姆-萨特）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-book3-p1" onclick="onTocLinkClick(this)">第三编 · 第一部分：斗争是可理解的吗？</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_02_p1_ch01-sec-1" onclick="onTocLinkClick(this)">第一部分 第一章 冲突：总体化的环节，抑或不可化约的裂隙？</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-2" onclick="onTocLinkClick(this)">辩证可理解性的三项要素</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-3" onclick="onTocLinkClick(this)">作为事件的斗争之统一性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-4" onclick="onTocLinkClick(this)">分析性研究的不足</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-5" onclick="onTocLinkClick(this)">构成人类历史的劳动—冲突关系</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-6" onclick="onTocLinkClick(this)">马克思主义理论中的形式矛盾</a>
@@ -1240,37 +1230,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_03_p1_ch02-sec-1" onclick="onTocLinkClick(this)">第一部分 第二章 个体冲突与社会集合体根本冲突之间的关系</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-2" onclick="onTocLinkClick(this)">肉身化与独特化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-3" onclick="onTocLinkClick(this)">直接总体化：肉身化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-4" onclick="onTocLinkClick(this)">中介总体化：独特化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-5" onclick="onTocLinkClick(this)">拳赛概念化的不可能性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-6" onclick="onTocLinkClick(this)">结论</a>
@@ -1278,37 +1268,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_04_p1_ch03-sec-1" onclick="onTocLinkClick(this)">第一部分 第三章 誓约群体内部冲突的可理解性</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-2" onclick="onTocLinkClick(this)">非确定性与矛盾</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-3" onclick="onTocLinkClick(this)">共同个体将实践—惰性实现为纯粹的否定性实践</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-4" onclick="onTocLinkClick(this)">统一性作为对抗关系的意义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-5" onclick="onTocLinkClick(this)">一个亚群体战胜另一个亚群体是否总具有意义？</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-6" onclick="onTocLinkClick(this)">结论</a>
@@ -1316,49 +1306,49 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_05_p1_ch04-sec-1" onclick="onTocLinkClick(this)">第一部分 第四章 作为反劳动的未决斗争</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_06_p1_ch05-sec-1" onclick="onTocLinkClick(this)">第一部分 第五章 社会斗争是可理解的吗？（苏联社会的历史研究）</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-2" onclick="onTocLinkClick(this)">历史化的三个阶段</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-3" onclick="onTocLinkClick(this)">经由未来的统一</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-4" onclick="onTocLinkClick(this)">从人对物的治理到官僚制：实践与实践—过程</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-5" onclick="onTocLinkClick(this)">潜在冲突的歧义性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-6" onclick="onTocLinkClick(this)">公开的冲突与走向统一的进程</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-7" onclick="onTocLinkClick(this)">结论</a>
@@ -1366,37 +1356,39 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-book3-p2" onclick="onTocLinkClick(this)">第三编 · 第二部分：指导性社会中的包摄性总体化：辩证法与反辩证法的关系</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part6" onclick="onTocLinkClick(this)">第二卷 · 第三编 第二部分：指导性社会中的包摄性总体化</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_07_p2_ch01-sec-1" onclick="onTocLinkClick(this)">第二部分 第一章 主权实践的独特性与肉身化</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_08_p2_ch02-sec-1" onclick="onTocLinkClick(this)">第二部分 第二章 主权者在个体中的肉身化</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_08_p2_ch02-sec-2" onclick="onTocLinkClick(this)">肉身化的偶然性与适切性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_08_p2_ch02-sec-3" onclick="onTocLinkClick(this)">个人方程：偏离的必然性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_08_p2_ch02-sec-4" onclick="onTocLinkClick(this)">偏离的意义：人并非为人而造</a>
@@ -1404,61 +1396,61 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_09_p2_ch03-sec-1" onclick="onTocLinkClick(this)">第二部分 第三章 包摄性总体化：肉身化的肉身化</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_10_p2_ch04-sec-1" onclick="onTocLinkClick(this)">第二部分 第四章 螺旋：循环性与异变</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_11_p2_ch05-sec-1" onclick="onTocLinkClick(this)">第二部分 第五章 统一性的三项要素</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_12_p2_ch06-sec-1" onclick="onTocLinkClick(this)">第二部分 第六章 客观性与个人特质（一种客观漂移：斯大林主义反犹主义）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_13_p2_ch07-sec-1" onclick="onTocLinkClick(this)">第二部分 第七章 辩证的可理解性：秩序之无序与无序之秩序的循环综合</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_14_p2_ch08-sec-1" onclick="onTocLinkClick(this)">第二部分 第八章 包摄性总体化的意义</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_15_p2_ch09-sec-1" onclick="onTocLinkClick(this)">第二部分 第九章 包摄性总体化的存在：历史唯心主义与处境化方法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_15_p2_ch09-sec-2" onclick="onTocLinkClick(this)">包摄性总体化的自在存在只能被徒劳地指向</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_15_p2_ch09-sec-3" onclick="onTocLinkClick(this)">死亡，作为通向自在存在之窗口的自在虚无的经验：满布孔洞的历史</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_15_p2_ch09-sec-4" onclick="onTocLinkClick(this)">实践—过程的自在存在：内在性的外在限度与外在性的内在限度</a>
@@ -1466,127 +1458,123 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-book3-p3" onclick="onTocLinkClick(this)">第三编 · 第三部分：实践的独特性：有机循环的解体与历史的降临</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part7" onclick="onTocLinkClick(this)">第二卷 · 第三编 第三部分：实践的独特性与未刊附录</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_16_p3_ch01-sec-1" onclick="onTocLinkClick(this)">第三部分 第一章 实践相对于生命的自主性与界限</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_17_p3_ch02-sec-1" onclick="onTocLinkClick(this)">第三部分 第二章 质疑统一性范畴：实践有机体还是第一台机器</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_18_p3_ch03-sec-1" onclick="onTocLinkClick(this)">第三部分 第三章 作为发明的统一性</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_19_p3_ch04-sec-1" onclick="onTocLinkClick(this)">第三部分 第四章 作为劳动与异化的本质</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_20_p3_ch05-sec-1" onclick="onTocLinkClick(this)">第三部分 第五章 辩证领会：以总体化时间化之名对实证理性的控制</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_21_p3_ch06-sec-1" onclick="onTocLinkClick(this)">第三部分 第六章 两种实践</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_22_p3_ch07-sec-1" onclick="onTocLinkClick(this)">第三部分 第七章 结论：守护有机体——行动的不可化约之规定</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-appendix" onclick="onTocLinkClick(this)">附录（1961–1962）：未刊手稿与笔记</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_23_appendix-sec-1" onclick="onTocLinkClick(this)">附录（1961–1962）</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
-      <a href="#v2_23_appendix-sec-2" onclick="onTocLinkClick(this)">历史事件[^1]</a>
+      <a href="#v2_23_appendix-sec-2" onclick="onTocLinkClick(this)">历史事件</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-3" onclick="onTocLinkClick(this)">时间</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-4" onclick="onTocLinkClick(this)">进步</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-7" onclick="onTocLinkClick(this)">观念及其历史行动</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-9" onclick="onTocLinkClick(this)">非独裁社会中的总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-10" onclick="onTocLinkClick(this)">提纲</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-11" onclick="onTocLinkClick(this)">[资本主义体制中的]总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-15" onclick="onTocLinkClick(this)">总体化：威尼斯［的历史］</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-19" onclick="onTocLinkClick(this)">包摄性总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-20" onclick="onTocLinkClick(this)">历史对人而言是本质的吗？</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-21" onclick="onTocLinkClick(this)">历史诉诸历史</a>
@@ -1594,29 +1582,25 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-back" onclick="onTocLinkClick(this)">卷末：译者按与原书术语表</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_24_trans_note-sec-1" onclick="onTocLinkClick(this)">译者按（昆廷·霍尔）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_25_glossary-sec-1" onclick="onTocLinkClick(this)">原书术语表</a>
     </div>
   </li>
 </ul>
+  </li>
+</ul>
     </aside>
     <main class="web-main">
       <div id="cover-top"><section class="cover-page">
-  <div class="cover-badge">Mode B · 全三卷原著精译合集</div>
+  <div class="cover-badge">全三卷 · 原著精译合集</div>
   <h1 class="cover-title">辩证理性批判（全三卷合集）</h1>
   <p class="cover-subtitle">前导卷《方法问题》· 第一卷《实践集合体理论》· 第二卷《历史的可理解性》</p>
   <div class="cover-meta">
@@ -1625,26 +1609,26 @@ nav.toc-page .toc-sec > .toc-row a {
     <div><strong>底本依据</strong>：对照原版逐段精译润色（附全部原书注释双语校译与延伸简批）</div>
   </div>
   <div class="cover-note">
-    本合集完整收录萨特《辩证理性批判》前导卷《方法问题》、第一卷《实践集合体理论》与第二卷《历史的可理解性》（含詹姆逊双卷前言、编者序、1961–1962 未竟附录与原书术语表），严格采用 Mode B 纯学术精译，不附讲解卡，全三卷术语高度统一。
+    本合集完整收录萨特《辩证理性批判》前导卷《方法问题》、第一卷《实践集合体理论》与第二卷《历史的可理解性》（含詹姆逊双卷前言、编者序、1961–1962 未竟附录与原书术语表），严格采用纯学术直译润色，不附讲解卡，全三卷术语高度统一。
   </div>
 </section></div>
       <nav class="toc-page" id="inpage-toc" aria-label="全书页内目录">
   <div class="toc-heading">目　录</div>
   <div class="toc-toolbar"><button type="button" class="toc-tool-btn" onclick="setPartsOnlyToc(this)">仅展编目</button><button type="button" class="toc-tool-btn" onclick="setAllTocCollapsed(false, this)">展开全部</button><button type="button" class="toc-tool-btn" onclick="setAllTocCollapsed(true, this)">全部收起</button></div>
   <ul class="toc-tree">
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
     <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#part-v0" onclick="onTocLinkClick(this)">前导卷：方法问题</a>
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part1" onclick="onTocLinkClick(this)">前导卷：方法问题</a>
     </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v0_00_intro-sec-1" onclick="onTocLinkClick(this)">译者导言</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_00_intro-sec-2" onclick="onTocLinkClick(this)">致谢</a>
@@ -1652,31 +1636,31 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_01_preface-sec-1" onclick="onTocLinkClick(this)">序言</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_02_ch01-sec-1" onclick="onTocLinkClick(this)">第一章 马克思主义与存在主义</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_03_ch02-sec-1" onclick="onTocLinkClick(this)">第二章 中介与辅助学科问题</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v0_04_ch03-sec-1" onclick="onTocLinkClick(this)">第三章 前进—逆推法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_04_ch03-sec-2" onclick="onTocLinkClick(this)">筹划</a>
@@ -1684,91 +1668,87 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v0_05_conclusion-sec-1" onclick="onTocLinkClick(this)">结论</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#part-v1-front" onclick="onTocLinkClick(this)">第一卷 · 实践集合体理论：卷首：编者说明与詹姆逊前言</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part2" onclick="onTocLinkClick(this)">第一卷 · 导论：实践集合体理论：前言与导论</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_00_editor-sec-1" onclick="onTocLinkClick(this)">编者按</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_01_foreword-sec-1" onclick="onTocLinkClick(this)">前言</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part1" onclick="onTocLinkClick(this)">卷首：导论</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_02_intro_ch01-sec-1" onclick="onTocLinkClick(this)">导论 第一章 教条辩证法与批判辩证法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-2" onclick="onTocLinkClick(this)">1 辩证的一元论</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-3" onclick="onTocLinkClick(this)">2 科学理性与辩证理性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-4" onclick="onTocLinkClick(this)">3 黑格尔的教条主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-5" onclick="onTocLinkClick(this)">4 马克思的辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-6" onclick="onTocLinkClick(this)">5 马克思主义中的思维、存在与真理</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-7" onclick="onTocLinkClick(this)">6 现代马克思主义中的外在辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-8" onclick="onTocLinkClick(this)">7 自然辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-9" onclick="onTocLinkClick(this)">8 对外在辩证法的批判</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_02_intro_ch01-sec-10" onclick="onTocLinkClick(this)">9 辩证理性的领域</a>
@@ -1776,79 +1756,79 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_03_intro_ch02-sec-1" onclick="onTocLinkClick(this)">导论 第二章 批判性考察的批判</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-2" onclick="onTocLinkClick(this)">1 批判性考察的基础</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-3" onclick="onTocLinkClick(this)">2 作为可理解性的辩证理性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-4" onclick="onTocLinkClick(this)">3 总体与总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-5" onclick="onTocLinkClick(this)">4 批判性考察与总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-6" onclick="onTocLinkClick(this)">5 批判性考察与行动</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-7" onclick="onTocLinkClick(this)">6 斯大林主义问题</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-8" onclick="onTocLinkClick(this)">7 个体问题</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-9" onclick="onTocLinkClick(this)">8 总体化与历史</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-10" onclick="onTocLinkClick(this)">9 初级可理解性与次级可理解性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-11" onclick="onTocLinkClick(this)">10 本书的构想</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-12" onclick="onTocLinkClick(this)">11 个体与历史</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_03_intro_ch02-sec-13" onclick="onTocLinkClick(this)">12 理智把握与领会</a>
@@ -1856,31 +1836,33 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part2" onclick="onTocLinkClick(this)">第一编：从个体实践到实践—惰性</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part3" onclick="onTocLinkClick(this)">第一卷 · 第一编：从个体实践到实践—惰性</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_04_bk1_ch01-sec-1" onclick="onTocLinkClick(this)">第一编 第一章 作为总体化的个体实践</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_04_bk1_ch01-sec-2" onclick="onTocLinkClick(this)">1 需要</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_04_bk1_ch01-sec-3" onclick="onTocLinkClick(this)">2 否定之否定</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_04_bk1_ch01-sec-4" onclick="onTocLinkClick(this)">3 劳动</a>
@@ -1888,25 +1870,25 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_05_bk1_ch02-sec-1" onclick="onTocLinkClick(this)">第一编 第二章 作为不同物质性领域之间中介的人际关系</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_05_bk1_ch02-sec-2" onclick="onTocLinkClick(this)">1 孤立的个体</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_05_bk1_ch02-sec-3" onclick="onTocLinkClick(this)">2 二元关系与第三方</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_05_bk1_ch02-sec-4" onclick="onTocLinkClick(this)">3 相互性、剥削与压迫</a>
@@ -1914,31 +1896,31 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_06_bk1_ch03-sec-1" onclick="onTocLinkClick(this)">第一编 第三章 作为被总体化的总体的物质——与必然性的初次遭遇</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-2" onclick="onTocLinkClick(this)">1 匮乏与生产方式</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-5" onclick="onTocLinkClick(this)">2 作为个体与集体实践之异化对象化的加工过的物质</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-8" onclick="onTocLinkClick(this)">3 作为辩证考察之新结构的必然性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_06_bk1_ch03-sec-9" onclick="onTocLinkClick(this)">4 作为物质性的社会存在——阶级存在</a>
@@ -1946,43 +1928,43 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_07_bk1_ch04-sec-1" onclick="onTocLinkClick(this)">第一编 第四章 集结体</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-2" onclick="onTocLinkClick(this)">1 序列：排队</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-3" onclick="onTocLinkClick(this)">2 间接聚集：无线电广播</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-4" onclick="onTocLinkClick(this)">3 作为纽带的无能为力：自由市场</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-5" onclick="onTocLinkClick(this)">4 序列与舆论：大恐慌</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-6" onclick="onTocLinkClick(this)">5 序列与阶级：法国无产阶级</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_07_bk1_ch04-sec-7" onclick="onTocLinkClick(this)">6 集体实践</a>
@@ -1990,43 +1972,45 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part3" onclick="onTocLinkClick(this)">第二编：从群体到历史</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part4" onclick="onTocLinkClick(this)">第一卷 · 第二编：从群体到历史</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_08_bk2_ch01-sec-1" onclick="onTocLinkClick(this)">第二编 第一章 熔合群体</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-2" onclick="onTocLinkClick(this)">1 群体的生成</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-3" onclick="onTocLinkClick(this)">2 攻占巴士底狱</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-4" onclick="onTocLinkClick(this)">3 第三方与群体</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-5" onclick="onTocLinkClick(this)">4 相互性的中介：超越性—内在性的张力</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_08_bk2_ch01-sec-6" onclick="onTocLinkClick(this)">5 熔合群体的可理解性</a>
@@ -2034,25 +2018,25 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_09_bk2_ch02-sec-1" onclick="onTocLinkClick(this)">第二编 第二章 法定群体</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_09_bk2_ch02-sec-2" onclick="onTocLinkClick(this)">1 存续中的群体：分化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_09_bk2_ch02-sec-3" onclick="onTocLinkClick(this)">2 誓约</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_09_bk2_ch02-sec-4" onclick="onTocLinkClick(this)">3 友爱与恐惧</a>
@@ -2060,25 +2044,25 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_10_bk2_ch03-sec-1" onclick="onTocLinkClick(this)">第二编 第三章 组织</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_10_bk2_ch03-sec-2" onclick="onTocLinkClick(this)">1 有组织的实践与职能</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_10_bk2_ch03-sec-3" onclick="onTocLinkClick(this)">2 相互性与主动的被动性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_10_bk2_ch03-sec-4" onclick="onTocLinkClick(this)">3 结构；列维-斯特劳斯的著作</a>
@@ -2086,37 +2070,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_11_bk2_ch04-sec-1" onclick="onTocLinkClick(this)">第二编 第四章 被建构的辩证法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-2" onclick="onTocLinkClick(this)">1 个体实践与共同实践：搜捕</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-3" onclick="onTocLinkClick(this)">2 自发性与指挥</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-4" onclick="onTocLinkClick(this)">3 组织化亚群体中的分歧</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-5" onclick="onTocLinkClick(this)">4 作为过程的实践</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_11_bk2_ch04-sec-6" onclick="onTocLinkClick(this)">5 泰勒制</a>
@@ -2124,55 +2108,55 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_12_bk2_ch05-sec-1" onclick="onTocLinkClick(this)">第二编 第五章 作为他者的群体统一性：积极分子</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_13_bk2_ch06-sec-1" onclick="onTocLinkClick(this)">第二编 第六章 制度</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-2" onclick="onTocLinkClick(this)">1 群体中经中介的相互性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-3" onclick="onTocLinkClick(this)">2 清洗与恐怖</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-4" onclick="onTocLinkClick(this)">3 制度化与惰性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-5" onclick="onTocLinkClick(this)">4 制度化与主权</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-6" onclick="onTocLinkClick(this)">5 国家与社会</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-7" onclick="onTocLinkClick(this)">6 他者导向：十大金曲、种族主义与反犹主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_13_bk2_ch06-sec-8" onclick="onTocLinkClick(this)">7 官僚制与个人崇拜</a>
@@ -2180,37 +2164,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_14_bk2_ch07-sec-1" onclick="onTocLinkClick(this)">第二编 第七章 历史的位置</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-2" onclick="onTocLinkClick(this)">1 群体与集结体的相互性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-3" onclick="onTocLinkClick(this)">2 辩证考察的循环性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-4" onclick="onTocLinkClick(this)">3 作为制度、熔合群体与序列的工人阶级</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-5" onclick="onTocLinkClick(this)">4 经济主义、唯物主义与辩证法</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_14_bk2_ch07-sec-6" onclick="onTocLinkClick(this)">5 作为实践与过程的种族主义和殖民主义</a>
@@ -2218,31 +2202,31 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v1_15_bk2_ch08-sec-1" onclick="onTocLinkClick(this)">第二编 第八章 阶级斗争与辩证理性</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-2" onclick="onTocLinkClick(this)">1 匮乏、暴力与资产阶级人道主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-3" onclick="onTocLinkClick(this)">2 作为资产阶级实践—过程的马尔萨斯主义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-7" onclick="onTocLinkClick(this)">3 作为理性冲突的阶级斗争</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_15_bk2_ch08-sec-8" onclick="onTocLinkClick(this)">4 历史的可理解性：没有总体化者的总体化</a>
@@ -2250,79 +2234,69 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v1-part4" onclick="onTocLinkClick(this)">卷末：附录与原书术语表</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_16_appendix-sec-1" onclick="onTocLinkClick(this)">附录 萨特《方法问题》与《辩证理性批判》总序</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v1_17_glossary-sec-1" onclick="onTocLinkClick(this)">原书术语表</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-front" onclick="onTocLinkClick(this)">卷首：前言与编者序</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part5" onclick="onTocLinkClick(this)">第二卷 · 第三编 第一部分：斗争是可理解的吗？</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_00_foreword-sec-1" onclick="onTocLinkClick(this)">前言（弗雷德里克·詹姆逊）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_01_preface-sec-1" onclick="onTocLinkClick(this)">编者序（阿莱特·埃尔卡伊姆-萨特）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-book3-p1" onclick="onTocLinkClick(this)">第三编 · 第一部分：斗争是可理解的吗？</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_02_p1_ch01-sec-1" onclick="onTocLinkClick(this)">第一部分 第一章 冲突：总体化的环节，抑或不可化约的裂隙？</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-2" onclick="onTocLinkClick(this)">辩证可理解性的三项要素</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-3" onclick="onTocLinkClick(this)">作为事件的斗争之统一性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-4" onclick="onTocLinkClick(this)">分析性研究的不足</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-5" onclick="onTocLinkClick(this)">构成人类历史的劳动—冲突关系</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_02_p1_ch01-sec-6" onclick="onTocLinkClick(this)">马克思主义理论中的形式矛盾</a>
@@ -2330,37 +2304,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_03_p1_ch02-sec-1" onclick="onTocLinkClick(this)">第一部分 第二章 个体冲突与社会集合体根本冲突之间的关系</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-2" onclick="onTocLinkClick(this)">肉身化与独特化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-3" onclick="onTocLinkClick(this)">直接总体化：肉身化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-4" onclick="onTocLinkClick(this)">中介总体化：独特化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-5" onclick="onTocLinkClick(this)">拳赛概念化的不可能性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_03_p1_ch02-sec-6" onclick="onTocLinkClick(this)">结论</a>
@@ -2368,37 +2342,37 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_04_p1_ch03-sec-1" onclick="onTocLinkClick(this)">第一部分 第三章 誓约群体内部冲突的可理解性</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-2" onclick="onTocLinkClick(this)">非确定性与矛盾</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-3" onclick="onTocLinkClick(this)">共同个体将实践—惰性实现为纯粹的否定性实践</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-4" onclick="onTocLinkClick(this)">统一性作为对抗关系的意义</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-5" onclick="onTocLinkClick(this)">一个亚群体战胜另一个亚群体是否总具有意义？</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_04_p1_ch03-sec-6" onclick="onTocLinkClick(this)">结论</a>
@@ -2406,49 +2380,49 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_05_p1_ch04-sec-1" onclick="onTocLinkClick(this)">第一部分 第四章 作为反劳动的未决斗争</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_06_p1_ch05-sec-1" onclick="onTocLinkClick(this)">第一部分 第五章 社会斗争是可理解的吗？（苏联社会的历史研究）</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-2" onclick="onTocLinkClick(this)">历史化的三个阶段</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-3" onclick="onTocLinkClick(this)">经由未来的统一</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-4" onclick="onTocLinkClick(this)">从人对物的治理到官僚制：实践与实践—过程</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-5" onclick="onTocLinkClick(this)">潜在冲突的歧义性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-6" onclick="onTocLinkClick(this)">公开的冲突与走向统一的进程</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_06_p1_ch05-sec-7" onclick="onTocLinkClick(this)">结论</a>
@@ -2456,37 +2430,39 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-book3-p2" onclick="onTocLinkClick(this)">第三编 · 第二部分：指导性社会中的包摄性总体化：辩证法与反辩证法的关系</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part6" onclick="onTocLinkClick(this)">第二卷 · 第三编 第二部分：指导性社会中的包摄性总体化</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_07_p2_ch01-sec-1" onclick="onTocLinkClick(this)">第二部分 第一章 主权实践的独特性与肉身化</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_08_p2_ch02-sec-1" onclick="onTocLinkClick(this)">第二部分 第二章 主权者在个体中的肉身化</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_08_p2_ch02-sec-2" onclick="onTocLinkClick(this)">肉身化的偶然性与适切性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_08_p2_ch02-sec-3" onclick="onTocLinkClick(this)">个人方程：偏离的必然性</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_08_p2_ch02-sec-4" onclick="onTocLinkClick(this)">偏离的意义：人并非为人而造</a>
@@ -2494,61 +2470,61 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_09_p2_ch03-sec-1" onclick="onTocLinkClick(this)">第二部分 第三章 包摄性总体化：肉身化的肉身化</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_10_p2_ch04-sec-1" onclick="onTocLinkClick(this)">第二部分 第四章 螺旋：循环性与异变</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_11_p2_ch05-sec-1" onclick="onTocLinkClick(this)">第二部分 第五章 统一性的三项要素</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_12_p2_ch06-sec-1" onclick="onTocLinkClick(this)">第二部分 第六章 客观性与个人特质（一种客观漂移：斯大林主义反犹主义）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_13_p2_ch07-sec-1" onclick="onTocLinkClick(this)">第二部分 第七章 辩证的可理解性：秩序之无序与无序之秩序的循环综合</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_14_p2_ch08-sec-1" onclick="onTocLinkClick(this)">第二部分 第八章 包摄性总体化的意义</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_15_p2_ch09-sec-1" onclick="onTocLinkClick(this)">第二部分 第九章 包摄性总体化的存在：历史唯心主义与处境化方法</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_15_p2_ch09-sec-2" onclick="onTocLinkClick(this)">包摄性总体化的自在存在只能被徒劳地指向</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_15_p2_ch09-sec-3" onclick="onTocLinkClick(this)">死亡，作为通向自在存在之窗口的自在虚无的经验：满布孔洞的历史</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_15_p2_ch09-sec-4" onclick="onTocLinkClick(this)">实践—过程的自在存在：内在性的外在限度与外在性的内在限度</a>
@@ -2556,127 +2532,123 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-book3-p3" onclick="onTocLinkClick(this)">第三编 · 第三部分：实践的独特性：有机循环的解体与历史的降临</a>
-    </div>
+</ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d1 toc-kind-part has-children">
+    <div class="toc-row">
+      <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
+      <a href="#part7" onclick="onTocLinkClick(this)">第二卷 · 第三编 第三部分：实践的独特性与未刊附录</a>
+    </div>
+<ul class="toc-sub">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_16_p3_ch01-sec-1" onclick="onTocLinkClick(this)">第三部分 第一章 实践相对于生命的自主性与界限</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_17_p3_ch02-sec-1" onclick="onTocLinkClick(this)">第三部分 第二章 质疑统一性范畴：实践有机体还是第一台机器</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_18_p3_ch03-sec-1" onclick="onTocLinkClick(this)">第三部分 第三章 作为发明的统一性</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_19_p3_ch04-sec-1" onclick="onTocLinkClick(this)">第三部分 第四章 作为劳动与异化的本质</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_20_p3_ch05-sec-1" onclick="onTocLinkClick(this)">第三部分 第五章 辩证领会：以总体化时间化之名对实证理性的控制</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_21_p3_ch06-sec-1" onclick="onTocLinkClick(this)">第三部分 第六章 两种实践</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_22_p3_ch07-sec-1" onclick="onTocLinkClick(this)">第三部分 第七章 结论：守护有机体——行动的不可化约之规定</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-appendix" onclick="onTocLinkClick(this)">附录（1961–1962）：未刊手稿与笔记</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front has-children collapsed">
+  <li class="toc-d2 toc-kind-chap has-children collapsed">
     <div class="toc-row">
       <button type="button" class="toc-toggle" aria-label="展开或收起子目录" onclick="toggleTocNode(this)">▸</button>
       <a href="#v2_23_appendix-sec-1" onclick="onTocLinkClick(this)">附录（1961–1962）</a>
     </div>
 <ul class="toc-sub">
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
-      <a href="#v2_23_appendix-sec-2" onclick="onTocLinkClick(this)">历史事件[^1]</a>
+      <a href="#v2_23_appendix-sec-2" onclick="onTocLinkClick(this)">历史事件</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-3" onclick="onTocLinkClick(this)">时间</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-4" onclick="onTocLinkClick(this)">进步</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-7" onclick="onTocLinkClick(this)">观念及其历史行动</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-9" onclick="onTocLinkClick(this)">非独裁社会中的总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-10" onclick="onTocLinkClick(this)">提纲</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-11" onclick="onTocLinkClick(this)">[资本主义体制中的]总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-15" onclick="onTocLinkClick(this)">总体化：威尼斯［的历史］</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-19" onclick="onTocLinkClick(this)">包摄性总体化</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-20" onclick="onTocLinkClick(this)">历史对人而言是本质的吗？</a>
     </div>
   </li>
-  <li class="toc-d2 toc-kind-sub is-leaf toc-sec">
+  <li class="toc-d3 toc-kind-sub is-leaf toc-sec">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_23_appendix-sec-21" onclick="onTocLinkClick(this)">历史诉诸历史</a>
@@ -2684,27 +2656,23 @@ nav.toc-page .toc-sec > .toc-row a {
   </li>
 </ul>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
-    <div class="toc-row">
-      <span class="toc-spacer"></span>
-      <a href="#v2-part-back" onclick="onTocLinkClick(this)">卷末：译者按与原书术语表</a>
-    </div>
-  </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_24_trans_note-sec-1" onclick="onTocLinkClick(this)">译者按（昆廷·霍尔）</a>
     </div>
   </li>
-  <li class="toc-d1 toc-kind-front is-leaf">
+  <li class="toc-d2 toc-kind-chap is-leaf">
     <div class="toc-row">
       <span class="toc-spacer"></span>
       <a href="#v2_25_glossary-sec-1" onclick="onTocLinkClick(this)">原书术语表</a>
     </div>
   </li>
 </ul>
+  </li>
+</ul>
 </nav>
-      <section id="part-v0" class="part-divider">
+      <section id="part1" class="part-divider">
   <div class="part-label">前导卷</div>
   <h1 class="part-title-zh">方法问题</h1>
   <p class="part-title-en">Search for a Method (Questions de méthode)</p>
@@ -3259,10 +3227,10 @@ nav.toc-page .toc-sec > .toc-row a {
 </ol>
 </section>
 </section>
-<section id="part-v1-front" class="part-divider">
-  <div class="part-label">第一卷 · 实践集合体理论</div>
-  <h1 class="part-title-zh">卷首：编者说明与詹姆逊前言</h1>
-  <p class="part-title-en">Vol. 1: Theory of Practical Ensembles — Front Matter</p>
+<section id="part2" class="part-divider">
+  <div class="part-label">第一卷 · 导论</div>
+  <h1 class="part-title-zh">实践集合体理论：前言与导论</h1>
+  <p class="part-title-en">Vol. 1: Theory of Practical Ensembles — Introduction</p>
 </section>
 <section id="chap-v1_00_editor" class="chapter-section">
 <header class="chapter-header">
@@ -3350,11 +3318,6 @@ nav.toc-page .toc-sec > .toc-row a {
 </li>
 </ol>
 </section>
-</section>
-<section id="v1-part1" class="part-divider">
-  <div class="part-label">卷首</div>
-  <h1 class="part-title-zh">导论</h1>
-  <p class="part-title-en">Introduction</p>
 </section>
 <section id="chap-v1_02_intro_ch01" class="chapter-section">
 <header class="chapter-header">
@@ -3589,8 +3552,8 @@ nav.toc-page .toc-sec > .toc-row a {
 </ol>
 </section>
 </section>
-<section id="v1-part2" class="part-divider">
-  <div class="part-label">第一编</div>
+<section id="part3" class="part-divider">
+  <div class="part-label">第一卷 · 第一编</div>
   <h1 class="part-title-zh">从个体实践到实践—惰性</h1>
   <p class="part-title-en">Book I: From Individual Praxis to the Practico-Inert</p>
 </section>
@@ -4346,8 +4309,8 @@ nav.toc-page .toc-sec > .toc-row a {
 </ol>
 </section>
 </section>
-<section id="v1-part3" class="part-divider">
-  <div class="part-label">第二编</div>
+<section id="part4" class="part-divider">
+  <div class="part-label">第一卷 · 第二编</div>
   <h1 class="part-title-zh">从群体到历史</h1>
   <p class="part-title-en">Book II: From Groups to History</p>
 </section>
@@ -5505,11 +5468,6 @@ nav.toc-page .toc-sec > .toc-row a {
 </ol>
 </section>
 </section>
-<section id="v1-part4" class="part-divider">
-  <div class="part-label">卷末</div>
-  <h1 class="part-title-zh">附录与原书术语表</h1>
-  <p class="part-title-en">Annexe &amp; Glossary</p>
-</section>
 <section id="chap-v1_16_appendix" class="chapter-section">
 <header class="chapter-header">
 <h1 id="v1_16_appendix-sec-1" class="chapter-title">附录 萨特《方法问题》与《辩证理性批判》总序</h1>
@@ -5539,10 +5497,10 @@ nav.toc-page .toc-sec > .toc-row a {
 </header>
 <div class="table-wrap"><table><thead><tr><th>英文 / 法文原词</th><th>中文译名</th><th>释义</th></tr></thead><tbody><tr><td>alienation</td><td>异化</td><td>自由实践（<em>praxis</em>）被他者或实践—惰性接管并支配的境况。</td></tr><tr><td>alterity</td><td>他性</td><td>与相互性相对的分离关系。</td></tr><tr><td>analytical reason</td><td>分析理性</td><td>适用于作为自然科学对象的外在关系的理性形式。</td></tr><tr><td>anti-dialectic</td><td>反辩证法</td><td>实践（<em>praxis</em>）被实践—惰性反过来针对自身的结果。</td></tr><tr><td>class</td><td>阶级</td><td>三种集合体——制度化群体、誓约群体与序列——不断发展的总体化。</td></tr><tr><td>comprehension</td><td>领会</td><td>依据一个或多个行动者的目的对某种实践（<em>praxis</em>）的理解（参见“理智把握”）。</td></tr><tr><td>collective</td><td>集结体 / 集体物</td><td>与序列相对应的实践—惰性的被动结构。</td></tr><tr><td>common individual</td><td>共同个体</td><td>群体的成员（参见“群体”）。</td></tr><tr><td>constituent dialectic</td><td>建构性辩证法</td><td>个体实践（<em>praxis</em>）的辩证法。</td></tr><tr><td>constituted dialectic</td><td>被建构的辩证法</td><td>群体实践（<em>praxis</em>）的辩证法。</td></tr><tr><td>destiny</td><td>命运</td><td>镌刻在实践—惰性中的未来（参见“利益”）。</td></tr><tr><td>dialectic</td><td>辩证法</td><td>实践（<em>praxis</em>）在每一个层级上的可理解性。</td></tr><tr><td>ensemble</td><td>集合体</td><td>无论以何种方式关联起来的个体之聚集。</td></tr><tr><td>exigency</td><td>强制要求 / 迫切要求</td><td>由实践—惰性施加的必然性。</td></tr><tr><td><em>exis</em></td><td>滞态</td><td>与实践（<em>praxis</em>）相对的惰性而稳定的状态。</td></tr><tr><td>fraternity-terror</td><td>友爱—恐怖</td><td>个体与其所属誓约群体之间的关系。</td></tr><tr><td>fused group (<em>groupe en fusion</em>)</td><td>熔合群体</td><td>直接反对序列性且尚未结构化的新近形成的群体。</td></tr><tr><td>gathering (<em>rassemblement</em>)</td><td>聚集</td><td>能够构成群体的序列。</td></tr><tr><td>group</td><td>群体</td><td>每个成员都在相互性中为其他成员所规定的集合体（与序列相对）。</td></tr><tr><td>immanence-transcendence</td><td>内在性—超越性</td><td>同时统领群体并与之融为一体的能力，是熔合群体成员的特征。</td></tr><tr><td>institution</td><td>制度 / 制度化群体</td><td>因自身结构僵化以及内部出现主权与序列性而从誓约群体演变而来的群体。</td></tr><tr><td>intellection</td><td>理智把握 / 理智理解</td><td>对某种实践（<em>praxis</em>）的说明，未必依据其一个或多个行动者的目的（参见“领会”）。</td></tr><tr><td>interest</td><td>利益</td><td>在实践—惰性中的“自身之外的存在”（参见“命运”）。</td></tr><tr><td>investigation (<em>expérience</em>)</td><td>考察</td><td>理解历史的过程，这一过程与历史进程本身相对应。</td></tr><tr><td>multiplicity</td><td>杂多 / 复多体</td><td>无论以何种方式关联起来的个体之聚集。</td></tr><tr><td>organised group</td><td>组织化群体</td><td>建立在誓约基础上的群体。</td></tr><tr><td>other-direction (<em>extéro-conditionnement</em>)</td><td>他向制约 / 外部制约</td><td>主权者对序列的操纵。</td></tr><tr><td>pledged group</td><td>誓约群体</td><td>经由以誓约加以强化的权利与义务之有组织分配，从熔合群体演变而来的群体。</td></tr><tr><td>practico-inert</td><td>实践—惰性</td><td>凝聚了过往实践（<em>praxis</em>）的物质。</td></tr><tr><td><em>praxis</em></td><td>实践</td><td>个体或群体在某一目的的照亮下组织条件的活动。</td></tr><tr><td>project</td><td>筹划</td><td>通过实践（<em>praxis</em>）表达出来的、被选择的存在方式。</td></tr><tr><td>scarcity (<em>rareté</em>)</td><td>匮乏</td><td>满足一个集合体全部需要的偶然不可能性。</td></tr><tr><td>series</td><td>序列</td><td>每个成员都在他性中为其他成员所规定的集合体（与群体相对）。</td></tr><tr><td>sovereign</td><td>主权者</td><td>在制度化群体内部操纵序列的个体（或群体）。</td></tr><tr><td>statute</td><td>法定身份</td><td>个体（或集合体）就其由所属集合体类型所规定而言的状态。</td></tr><tr><td>structure</td><td>结构</td><td>一种被采纳的惰性，为组织化群体所特有，并向分析理性的考察开放。</td></tr><tr><td>third party (<em>tiers</em>)</td><td>第三方</td><td>通过观察或统领群体而使之统一的个体。</td></tr><tr><td>totalisation</td><td>总体化</td><td>正在不断发展中（<em>en cours</em>）的理解历史与创造历史的过程（萨特认为，卢卡奇等人所使用的“经院式”总体概念遮蔽了这一过程）。</td></tr><tr><td>transcendence (<em>dépassement</em>)</td><td>超越</td><td>超出当下条件、朝向一个既否定又涵纳这些条件的未来之过程。</td></tr><tr><td>transcendent (<em>transcendant</em>)</td><td>超验的 / 超出的</td><td>摆脱既定条件的。</td></tr><tr><td>univocal</td><td>单向的 / 单义的</td><td>单方面的、非相互的。</td></tr></tbody></table></div>
 </section>
-<section id="v2-part-front" class="part-divider">
-  <div class="part-label">卷首</div>
-  <h1 class="part-title-zh">前言与编者序</h1>
-  <p class="part-title-en">Foreword &amp; Editor’s Preface</p>
+<section id="part5" class="part-divider">
+  <div class="part-label">第二卷 · 第三编 第一部分</div>
+  <h1 class="part-title-zh">斗争是可理解的吗？</h1>
+  <p class="part-title-en">Vol. 2: The Intelligibility of History — Book III, Part I: Is Struggle Intelligible?</p>
 </section>
 <section id="chap-v2_00_foreword" class="chapter-section">
 <header class="chapter-header">
@@ -5632,11 +5590,6 @@ nav.toc-page .toc-sec > .toc-row a {
 <p class="body-p">为了完成这项事业，作者原本不得不阅读的历史学、社会学与科学著作（以及他或许会因此着手撰写的专题研究）数量过于庞大——例如，可见他关于威尼斯史的笔记；他还曾思考过中国史、封建法国、殖民主义史以及“无历史”的社会——这对单一个人而言实在太过浩繁。他在解释自己放弃这部著作时，常常这样说道。同时还必须回忆起，直到 1972 年才出版第三卷的《家庭白痴》，此前一直被搁置，直至 1963 年《词语》完稿，并且还需要进一步的研究。</p>
 <p class="body-p">这第二卷的出发点如下。既然“历史是在由匮乏所产生的张力场的恒久框架中诞生并发展的”，那么思考历史的可理解性，首先就涉及回答这一前提性问题：斗争是可理解的吗？在此，研究路径同样是从简单走向复杂：个体搏斗、有组织群体内部亚群体的斗争、整个社会中的斗争。支撑全书的最初计划使我们能够辨识出若干主要划分及其从属部分。我试图将这些划分转化为标题与副标题，希望这能使本书更易于把握，或许也更便于阅读。鉴于这些标题无一可归于作者本人，将它们置于方括号之中并无意义：在此说明这一事实应当已经足够。在本卷末尾，读者将会看到一份全书所用主要概念/工具的术语表。正文中带星号的脚注为作者本人所作，而我的编者注则以数字编号。</p>
 <p class="body-p">阿莱特·埃尔卡伊姆-萨特</p>
-</section>
-<section id="v2-part-book3-p1" class="part-divider">
-  <div class="part-label">第三编 · 第一部分</div>
-  <h1 class="part-title-zh">斗争是可理解的吗？</h1>
-  <p class="part-title-en">Book III, Part I: Is Struggle Intelligible?</p>
 </section>
 <section id="chap-v2_02_p1_ch01" class="chapter-section">
 <header class="chapter-header">
@@ -6064,10 +6017,10 @@ nav.toc-page .toc-sec > .toc-row a {
 </ol>
 </section>
 </section>
-<section id="v2-part-book3-p2" class="part-divider">
-  <div class="part-label">第三编 · 第二部分</div>
-  <h1 class="part-title-zh">指导性社会中的包摄性总体化：辩证法与反辩证法的关系</h1>
-  <p class="part-title-en">Book III, Part II: The Totalization-of-Envelopment in a Directorial Society</p>
+<section id="part6" class="part-divider">
+  <div class="part-label">第二卷 · 第三编 第二部分</div>
+  <h1 class="part-title-zh">指导性社会中的包摄性总体化</h1>
+  <p class="part-title-en">Book III, Part II: Totalization of Envelopment in a Directorial Society</p>
 </section>
 <section id="chap-v2_07_p2_ch01" class="chapter-section">
 <header class="chapter-header">
@@ -6532,10 +6485,10 @@ nav.toc-page .toc-sec > .toc-row a {
 </ol>
 </section>
 </section>
-<section id="v2-part-book3-p3" class="part-divider">
-  <div class="part-label">第三编 · 第三部分</div>
-  <h1 class="part-title-zh">实践的独特性：有机循环的解体与历史的降临</h1>
-  <p class="part-title-en">Book III, Part III: Singularity of Praxis</p>
+<section id="part7" class="part-divider">
+  <div class="part-label">第二卷 · 第三编 第三部分</div>
+  <h1 class="part-title-zh">实践的独特性与未刊附录</h1>
+  <p class="part-title-en">Book III, Part III: Singularity of Praxis &amp; Appendix (1961–1962)</p>
 </section>
 <section id="chap-v2_16_p3_ch01" class="chapter-section">
 <header class="chapter-header">
@@ -6707,11 +6660,6 @@ nav.toc-page .toc-sec > .toc-row a {
 </ol>
 </section>
 </section>
-<section id="v2-part-appendix" class="part-divider">
-  <div class="part-label">附录（1961–1962）</div>
-  <h1 class="part-title-zh">未刊手稿与笔记</h1>
-  <p class="part-title-en">Appendix (1961–2)</p>
-</section>
 <section id="chap-v2_23_appendix" class="chapter-section">
 <header class="chapter-header">
 <h1 id="v2_23_appendix-sec-1" class="chapter-title">附录（1961–1962）</h1>
@@ -6719,8 +6667,8 @@ nav.toc-page .toc-sec > .toc-row a {
 </header>
 <p class="body-p">以下诸页所载思考的旨趣在于，它们让读者得以一窥作者原本打算引领读者走向全书终点的路径。然而，在将它们付梓之前，我曾有所犹豫。萨特生前常说，他是边写边思考的。这是什么意思呢？意思是，他落笔于纸上的并非只是业已成型或正在萌芽的观念。相反，他常常会详尽地探索某一论证的种种可能性，而一旦遇到困难便径直中断（并不试图修正自己的尝试），转而在另一张纸上从头开始与自己的对话。因此，或许比其他哲学家更是如此，他的笔记的地位依然存疑。</p>
 <p class="body-p">A.E.-S.</p>
-<h2 id="v2_23_appendix-sec-2" class="sec-h2">历史事件<sup class="fnref"><a id="v2_23_appendix-fnref-1" href="#v2_23_appendix-fn-1">[1]</a></sup></h2>
-<p class="body-p">具有转变我们自身之过去的效果（1939年的战争将我们的过去变成了一件轻而易举的猎物）：亦即转变其意涵。简而言之，将曾经是绝对的“体验到的东西”与被体验到的实在区分开来。并将曾被把握为绝对的东西作为幻觉加以拒斥。无论人是屈服（正如1939年的我们那样）；还是人采取行动却归于失败（归根结底，失败必然谴责一场密谋，而且归咎于偶然因素的成分越少，这种谴责就越严厉；它使失败者变成了一个把自己的生活当作神话来过的人）；抑或人取得成功（凯旋的胜利者已成为他者，并将其追寻视为他者：胜利的隐秘失败）。</p>
+<h2 id="v2_23_appendix-sec-2" class="sec-h2">历史事件</h2>
+<p class="body-p">具有转变我们自身之过去的效果<sup class="fnref"><a id="v2_23_appendix-fnref-1" href="#v2_23_appendix-fn-1">[1]</a></sup>（1939年的战争将我们的过去变成了一件轻而易举的猎物）：亦即转变其意涵。简而言之，将曾经是绝对的“体验到的东西”与被体验到的实在区分开来。并将曾被把握为绝对的东西作为幻觉加以拒斥。无论人是屈服（正如1939年的我们那样）；还是人采取行动却归于失败（归根结底，失败必然谴责一场密谋，而且归咎于偶然因素的成分越少，这种谴责就越严厉；它使失败者变成了一个把自己的生活当作神话来过的人）；抑或人取得成功（凯旋的胜利者已成为他者，并将其追寻视为他者：胜利的隐秘失败）。</p>
 <p class="body-p">因此，事实在于，历史事件无论是什么，都凭借其未被预期这一点而赋予我们的过去以转变；或者因为——即便被预期到了——它也是被预期到的出乎意料之事。那么，这一过去是被超越者；但它也是在我们身后被创造出来的本质，它支撑着我们（超越的跳板）。我们在生活中自行修改它，但（除了危机、奇遇或意外之外）通常是连续不断地修改的。历史事实：夏尔·包法利发现了那些信件。</p>
 <p class="body-p">因此可以理解，历史事件撕裂了过去。那么，过去就是存在（一种先验的社会规定：工人）、本质（由人所加工的物质对自身的制约）以及誓约（对某一群体的归属）。</p>
 <p class="body-p">那么，存在被转变了<sup class="fnref"><a id="v2_23_appendix-fnref-2" href="#v2_23_appendix-fn-2">[2]</a></sup>（例子：通过加工过的物质的转变，手艺工人的去技能化、技术性失业等等）。本质被逆转了：由我加工过的物质在新的语境中承担了另一种意义。1914年，无政府工团主义工会发现了群众以及自身的无能，于是将自己把握为未能作出调整、把握为在自以为充分有效运转之时实则徒劳无功（自欺：真相在于，在某种程度上它们本来就没有运转得那么好）。一言以蔽之，外在于我的世界的变化，在我的本质——这是一种内在关系（一种为了超越而保存在自身内部的否定）——中转变了我。例如，正是高唱《马赛曲》（<em>Marseillaise</em>）的群众的出现，令工会领袖们目瞪口呆并改变了他们。但他们并没有制造出这些群众，而这些群众也没有直接作用于他们。至于誓约，他们并未从中得到解脱，但他们也不再有义务履行它，因为履行它已是不可能的。一种抉择：你依然要做你所起誓的事（1960年1月沙勒对叛乱分子的隐含誓约<sup class="fnref"><a id="v2_23_appendix-fnref-3" href="#v2_23_appendix-fn-3">[3]</a></sup>：“回家吧，阿尔及利亚将继续属于法国”）：你固守它，以断言自身。你可能会死（自杀）：这意味着你通过死亡断言自己绝不改变。此处的自杀 = 针对历史的一种挑衅行为。你选择了存在的绝对恒常性。受骗：你选择了非存在，以及成为未来历史的“为他对象”。</p>
@@ -6923,8 +6871,8 @@ nav.toc-page .toc-sec > .toc-row a {
 <p class="body-p">存在着一种观念的实践—惰性场。</p>
 <p class="body-p">于是，观念作为加工过的物质，成为了行动的一个历史环节。</p>
 <p class="body-p">保留着观念的语词：各种（不同的）意义的物质综合。诗歌与物质性：诗歌实践利用惰性综合（或毋宁说强加于语言质料之上的各种印记的惰性毗连），并将其造就为一种诗歌综合——将历史意义（一般历史、个体历史）与实践意蕴混合在一起。</p>
-<h3 id="v2_23_appendix-sec-8" class="sec-h3">[语词]<sup class="fnref"><a id="v2_23_appendix-fnref-18" href="#v2_23_appendix-fn-18">[18]</a></sup></h3>
-<p class="body-p">语词永恒地具有序列化与制度性。它是序列的项，是序列的根据。而我赋予它以它的意义，是因为作为他者的他人赋予它以那种意义。如果“花”这个词对我来说并不意指“雨”，这首先不是因为我将无法被理解，而是首先因为序列中的他人赋予了它这一意义，而这一意义由此脱离了我的掌控。然而与此同时，使用一个语词乃是一种实践，因为它趋向于创造一个群体。因为语词同时趋向于中介并创造相互性。与此同时，它充当着第三方。因此，交流并非通过语词实现，而是通过参照语词来实现：它同时作为一项制度、作为与语境的直接关系、以及作为被序列化的第三方而起作用。语言制度正是被序列化的第三方。毫无疑问，车间里的每件工具也都是如此。但工具具有更为直接显见的实践功能（由于它有形的成果和可见的惰性）。借助工具，我使自己成为惰性的，以便作用于惰性物。借助语词，这一点就不那么显见。然而，就其自身而言，它是一项制度，是一种惰性。而首要的目标就是在他人身上将它作为惰性唤醒；或者毋宁说，通过这一超越惰性的语词去触动他人。如果口头语词不曾（潜在地）早已是书写的，那么书面语词（一种物质对象，黏土或石头上的刻画）就永远不会被发明出来。这里涉及的是同一件事：通过结构与滞态（<em>hexis</em>）（语音学）对气息进行规定，或者对石头进行规定等等。不过，在前一种情形中，物质性更为稀薄（在气体可以稀薄的意义上）：不可见。</p>
+<h3 id="v2_23_appendix-sec-8" class="sec-h3">[语词]</h3>
+<p class="body-p">语词<sup class="fnref"><a id="v2_23_appendix-fnref-18" href="#v2_23_appendix-fn-18">[18]</a></sup>永恒地具有序列化与制度性。它是序列的项，是序列的根据。而我赋予它以它的意义，是因为作为他者的他人赋予它以那种意义。如果“花”这个词对我来说并不意指“雨”，这首先不是因为我将无法被理解，而是首先因为序列中的他人赋予了它这一意义，而这一意义由此脱离了我的掌控。然而与此同时，使用一个语词乃是一种实践，因为它趋向于创造一个群体。因为语词同时趋向于中介并创造相互性。与此同时，它充当着第三方。因此，交流并非通过语词实现，而是通过参照语词来实现：它同时作为一项制度、作为与语境的直接关系、以及作为被序列化的第三方而起作用。语言制度正是被序列化的第三方。毫无疑问，车间里的每件工具也都是如此。但工具具有更为直接显见的实践功能（由于它有形的成果和可见的惰性）。借助工具，我使自己成为惰性的，以便作用于惰性物。借助语词，这一点就不那么显见。然而，就其自身而言，它是一项制度，是一种惰性。而首要的目标就是在他人身上将它作为惰性唤醒；或者毋宁说，通过这一超越惰性的语词去触动他人。如果口头语词不曾（潜在地）早已是书写的，那么书面语词（一种物质对象，黏土或石头上的刻画）就永远不会被发明出来。这里涉及的是同一件事：通过结构与滞态（<em>hexis</em>）（语音学）对气息进行规定，或者对石头进行规定等等。不过，在前一种情形中，物质性更为稀薄（在气体可以稀薄的意义上）：不可见。</p>
 <p class="body-p">因此，一个超越的、实践—惰性的语词既被指称又进行指称。作为惰性物，它标记着我的惰性，以唤起他人身上的惰性：我通过说话使自己成为惰性的，但这是为了在他人身上唤醒惰性。这恰恰关乎实践活动如何利用惰性来辩证地改造实践场。然而：（1）语词就这样在一种实践中被利用（即便后者的目的是维持序列性与惰性物）；（2）它在他人身上唤醒惰性物，只要这一惰性物可能成为一种实践的开端：命令；（3）它通过被序列化的第三方的显现而压制了相互性。语词的保存性特征：它唤起制度与作为整体的社会。</p>
 <p class="body-p">现代诗歌：一种试图玩味语词物质性的尝试。<sup class="fnref"><a id="v2_23_appendix-fnref-19" href="#v2_23_appendix-fn-19">[19]</a></sup>借助物质性的魔咒，让诸种意义透过实践—惰性场（一半是惰性，一半是单一印记）相互渗透。诸种意义同时既联合又相互渗透，却并不彼此改变（而不是处于纯粹的外在性之中）。让语词彼此点燃。简言之，利用语词之间的关系，使每一个语词——作为惰性物——似乎都在完成其诸种意义的否定综合。</p>
 <h2 id="v2_23_appendix-sec-9" class="sec-h2">非独裁社会中的总体化</h2>
@@ -7001,8 +6949,8 @@ nav.toc-page .toc-sec > .toc-row a {
 <p class="body-p">在这一层面上，我们有了序列性与制度。而每一个序列性与制度性的集合体都因匮乏而不能完全维系在一起。由此产生了群体与发明（它同时是一项技术、一种组织以及一项关于牺牲者的决断）。例如：带犁铧农具的发明制造了最初的人力匮乏。相对于犁而言，人手不足：人同时既匮乏又多余。奴隶制的发明。在这一层面上，每一个改变制度的群体都在作用于序列。而一个群体对序列与制度的改造，生产出了体制。</p>
 <p class="body-p">体制被界定为一个无意图的循环性过程，只要它处于大规模层面（让一个奴隶干活并不等于发明奴隶制），但在小规模层面却是有意图的（异质的：质量取决于数量）。为什么是体制？因为实践场的统一性折返到发明之上，并以众人的名义限定它。实践场——作为我的，也经由他人而作为他者的——折返到我身上，并将我限定为我的—他者：即在外在性中、却在内在中将我限定为这一场域的（众人之中的）人，将我的实践限定为这一场域中的实践。简言之，统一性乃是实践场——透过他人的中介——向其居住者的折返，以便在内在外在性中将他限定为一个居住者。如此一来，我们所有人都将成为居住者，序列便由此构成。我在他者的家中将自己看作他者。而外部威胁可能促使实践场创造出群体，但在内在性中却是作为他者（一个民族）。</p>
 <p class="body-p">从某个场域中货币（例如）被发明出来的那一刻起，它就成为了一项制度。它要么瓦解群体（如果它来自别处），要么采纳群体的循环性。这意味着货币效应会改变原因。由这些对象在一个辩证场域中的存在而降临到对象之上（强加给它们以各自的实践）的循环性（无论你设想得多么复杂）：这就是体制。</p>
-<h3 id="v2_23_appendix-sec-12" class="sec-h3">主题<sup class="fnref"><a id="v2_23_appendix-fnref-25" href="#v2_23_appendix-fn-25">[25]</a></sup></h3>
-<p class="body-p">肉身化</p>
+<h3 id="v2_23_appendix-sec-12" class="sec-h3">主题</h3>
+<p class="body-p">肉身化<sup class="fnref"><a id="v2_23_appendix-fnref-25" href="#v2_23_appendix-fn-25">[25]</a></sup></p>
 <p class="body-p">包摄性总体化</p>
 <p class="body-p">外在性的总体化</p>
 <p class="body-p">内在性的总体化</p>
@@ -7320,11 +7268,6 @@ nav.toc-page .toc-sec > .toc-row a {
 </li>
 </ol>
 </section>
-</section>
-<section id="v2-part-back" class="part-divider">
-  <div class="part-label">卷末</div>
-  <h1 class="part-title-zh">译者按与原书术语表</h1>
-  <p class="part-title-en">Translator’s Note &amp; Glossary</p>
 </section>
 <section id="chap-v2_24_trans_note" class="chapter-section">
 <header class="chapter-header">
